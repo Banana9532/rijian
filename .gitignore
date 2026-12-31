@@ -1,0 +1,14 @@
+.tools/
+.gradle/
+**/build/
+**/.gradle/
+local.properties
+*.jks
+*.keystore
+*.enc.json
+*.env
+*.apk
+*.log
+.idea/
+private/
+node_modules/

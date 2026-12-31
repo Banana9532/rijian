@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' version '8.9.2' }
+android {
+ namespace 'cn.rijian.calendar'
+ compileSdk 35
+ defaultConfig {
+  applicationId 'cn.rijian.calendar'
+  minSdk 26
+  targetSdk 35
+  versionCode 1
+  versionName '1.0'
+ }
+ sourceSets.main.assets.srcDirs = ['../../web']
+}
